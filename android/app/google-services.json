@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "491433011108",
+    "project_id": "sakshi-7821d",
+    "storage_bucket": "sakshi-7821d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491433011108:android:0f712a78d63640a0110331",
+        "android_client_info": {
+          "package_name": "com.mycompany.angle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "491433011108-v5i8sa96usippenrkaigj83n0puit5an.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.angle",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "491433011108-s38li9hsrm2d742unb3a1br6ni0f8mlc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEIY_zVphM8TOm065J_nJzIjxue5_BSZo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "491433011108-s38li9hsrm2d742unb3a1br6ni0f8mlc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "491433011108-3beb28h3enqrobfp2ngcfdt06geq3a78.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.angle"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
